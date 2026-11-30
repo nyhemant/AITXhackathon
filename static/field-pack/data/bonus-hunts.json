@@ -670,7 +670,7 @@
       "challenges": [
         {
           "id": "auto_sci_hands_on",
-          "text": "Galleries: 15 quiet seconds on the Hands-on lab — moving, hiding, eating, or resting?",
+          "text": "Get Charged Up: find the Bed of Nails or the Giant Lever — which would you try first?",
           "age_fit": [
             "2-3",
             "4-5",
@@ -680,7 +680,7 @@
         },
         {
           "id": "auto_sci_planet",
-          "text": "Planetarium: 15 quiet seconds on the Planet / space hall — moving, hiding, eating, or resting?",
+          "text": "Dorrance DOME: if you catch a show, point to something farther away than the Moon",
           "age_fit": [
             "2-3",
             "4-5",
@@ -690,7 +690,7 @@
         },
         {
           "id": "auto_cm_free_explore",
-          "text": "Kid pick: 15 quiet seconds on the Free explore — moving, hiding, eating, or resting?",
+          "text": "CaveScape: crawl one tunnel, then guess what the walls are made of (packing tape!)",
           "age_fit": [
             "2-3",
             "4-5",

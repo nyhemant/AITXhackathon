@@ -2102,9 +2102,16 @@ SEO_TITLE_LABELS = {
     # 2026-11-23 weekly: title/H1 match "<zoo> scavenger hunt".
     "st-louis-zoo": "St. Louis Zoo Scavenger Hunt",
     "lincoln-park-zoo": "Lincoln Park Zoo Scavenger Hunt",
+    # 2026-11-30 top-10 pass: "<place> scavenger hunt" with Phoenix; full name in the H1.
+    "arizona-science-center": "Phoenix Science Museum Scavenger Hunt: AZ Science Center",
 }
 
 SEO_META_DESCRIPTIONS = {
+    # 2026-11-30 top-10 pass
+    "arizona-science-center": (
+        "Science museum scavenger hunt in Phoenix: print an Arizona Science Center hunt "
+        "with the Evans Family SkyCycle and the Dorrance DOME — KidZooKit."
+    ),
     # 2026-11-16 unfreeze (A)
     "museum-of-science-industry-chi": (
         "Science museum scavenger hunt in Chicago: print a Museum of Science and Industry "

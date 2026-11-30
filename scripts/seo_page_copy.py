@@ -253,3 +253,12 @@ PAGE_COPY["/field-pack/lincoln-park-zoo/"] = {
         "Wildlife Center. Print the hunt below and tick off the apes, the penguins and the lions."
     ),
 }
+PAGE_COPY["/field-pack/arizona-science-center/"] = {
+    "h1": "Phoenix Science Museum Scavenger Hunt: Arizona Science Center",
+    "intro": (
+        "Looking for a science museum scavenger hunt in Phoenix? Arizona Science Center in "
+        "downtown Phoenix has four levels of hands-on exhibits, the Dorrance DOME and the CREATE "
+        "makerspace. Print the hunt below and tick off All About Me, Flight Zone, the Evans Family "
+        "SkyCycle and CaveScape as kids find them."
+    ),
+}
