@@ -50,7 +50,7 @@
     },
     {
       "id": "sci_planet",
-      "label": "Dorrance Planetarium",
+      "label": "Dorrance DOME",
       "emoji": "🪐",
       "one_liner": "Sky show if ticketed.",
       "tags": [
@@ -69,11 +69,11 @@
       },
       "catalog_id": "sci-planet",
       "presence": "verified",
-      "presence_checked": "2026-11-16",
-      "display_label": "Dorrance Planetarium",
-      "presence_note": "Planetarium typical; confirm show schedule on azscience.org.",
+      "presence_checked": "2026-11-30",
+      "display_label": "Dorrance DOME",
+      "presence_note": "Formerly the Dorrance Planetarium; renamed Dorrance DOME (opened Oct 2025). Daytime shows are ticketed on top of admission.",
       "presence_source": "official_animals_page",
-      "presence_url": "https://www.azscience.org/experience/dorrance-planetarium/"
+      "presence_url": "https://www.azscience.org/experience/dorrance-dome/"
     },
     {
       "id": "sci_rocket",
@@ -361,7 +361,7 @@
     },
     {
       "id": "azs_solarville",
-      "label": "SolarVille",
+      "label": "Solarville",
       "emoji": "☀️",
       "one_liner": "See how sun power runs a town.",
       "tags": [
@@ -373,16 +373,16 @@
         "6-8",
         "9+"
       ],
-      "zone": "SolarVille",
+      "zone": "Solarville",
       "qa_card": {
-        "question": "What did you notice about the SolarVille?",
+        "question": "What did you notice about the Solarville?",
         "answer": "Tell a grown-up one thing you saw!"
       },
       "presence": "verified",
       "presence_checked": "2026-11-16",
       "presence_source": "official_animals_page",
       "presence_url": "https://www.azscience.org/experience/all-exhibitions/",
-      "display_label": "SolarVille",
+      "display_label": "Solarville",
       "core": false
     }
   ],
@@ -413,12 +413,38 @@
       "name": "Imaginarium",
       "reason": "Taxonomy leakage from children's museum catalog.",
       "as_of": "2026-08-08"
+    },
+    {
+      "catalog_id": "sci-rocket",
+      "name": "Rockets & launch",
+      "reason": "Not on azscience.org all-exhibitions list (checked 2026-11-30).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "catalog_id": "sci-dinosaur",
+      "name": "Dinosaur hall",
+      "reason": "Not on azscience.org all-exhibitions list (checked 2026-11-30).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "catalog_id": "sci-shuttle",
+      "name": "Space shuttle / orbiter",
+      "reason": "Not on azscience.org all-exhibitions list (checked 2026-11-30).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "catalog_id": "cm-makery",
+      "name": "Creative Makery",
+      "reason": "Not on azscience.org all-exhibitions list (checked 2026-11-30).",
+      "as_of": "2026-11-30"
     }
   ],
   "presence_sources": [
     "https://www.azscience.org/",
     "https://www.azscience.org/experience/dorrance-planetarium/",
-    "https://www.azscience.org/experience/all-exhibitions/"
+    "https://www.azscience.org/experience/all-exhibitions/",
+    "https://www.azscience.org/experience/all-exhibitions/",
+    "https://www.azscience.org/experience/dorrance-dome/"
   ],
   "bonus_hunt": {
     "tagline": "Arizona Science Center bonus · Planetarium + Kid pick",
@@ -430,7 +456,7 @@
     "challenges": [
       {
         "id": "auto_sci_hands_on",
-        "text": "Galleries: 15 quiet seconds on the Hands-on lab — moving, hiding, eating, or resting?",
+        "text": "Get Charged Up: find the Bed of Nails or the Giant Lever — which would you try first?",
         "age_fit": [
           "2-3",
           "4-5",
@@ -440,7 +466,7 @@
       },
       {
         "id": "auto_sci_planet",
-        "text": "Planetarium: 15 quiet seconds on the Planet / space hall — moving, hiding, eating, or resting?",
+        "text": "Dorrance DOME: if you catch a show, point to something farther away than the Moon",
         "age_fit": [
           "2-3",
           "4-5",
@@ -450,7 +476,7 @@
       },
       {
         "id": "auto_cm_free_explore",
-        "text": "Kid pick: 15 quiet seconds on the Free explore — moving, hiding, eating, or resting?",
+        "text": "CaveScape: crawl one tunnel, then guess what the walls are made of (packing tape!)",
         "age_fit": [
           "2-3",
           "4-5",

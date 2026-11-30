@@ -100,6 +100,8 @@ PIN_SLUGS = frozenset({
     "california-science-center",
     # 2026-11-23 weekly: printable sheet up top on the St. Louis Zoo query page.
     "st-louis-zoo",
+    # 2026-11-30 top-10 pass: printable sheet up top on the Phoenix science museum query page.
+    "arizona-science-center",
 })
 BLOCK_SLUGS = TEST_SLUGS | PIN_SLUGS
 
