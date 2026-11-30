@@ -12,7 +12,7 @@
   "last_verified": "2026-08-23",
   "verified_by": "research",
   "status": "verified",
-  "tagline": "African elephants, then western lowland gorillas and African lions — Asia continent is not open yet.",
+  "tagline": "Starter list: African elephants, western lowland gorillas, then African lions — Asia opens March 1, 2027.",
   "practical": {
     "typical_duration": "half day",
     "ticket_note": "Asheboro; full day only if you must. Stroller/wagon mandatory.",
@@ -44,10 +44,11 @@
       },
       "catalog_id": "african-elephant",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "African elephant",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.nczoo.org/wildlife/animals/african-elephant"
     },
     {
       "id": "western_lowland_gorilla",
@@ -71,10 +72,11 @@
       },
       "catalog_id": "western-lowland-gorilla",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Western lowland gorilla",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.nczoo.org/wildlife/animals/western-lowland-gorilla"
     },
     {
       "id": "african_lion",
@@ -99,10 +101,11 @@
       },
       "catalog_id": "african-lion",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "African lion",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.nczoo.org/wildlife/animals/african-lion"
     },
     {
       "id": "chimpanzee",
@@ -126,10 +129,11 @@
       },
       "catalog_id": "chimpanzee",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Chimpanzee",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.nczoo.org/wildlife/animals/chimpanzee"
     },
     {
       "id": "reticulated_giraffe",
@@ -154,11 +158,12 @@
       },
       "catalog_id": "reticulated-giraffe",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Giraffe",
       "core": true,
-      "presence_note": "Official animals list: Giraffe. Soft Giraffe."
+      "presence_note": "Official animals list: Giraffe. Soft Giraffe.",
+      "presence_url": "https://www.nczoo.org/wildlife/animals/giraffe"
     },
     {
       "id": "zebra",
@@ -183,10 +188,11 @@
       },
       "catalog_id": "zebra",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Zebra",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.nczoo.org/wildlife/animals/zebra"
     },
     {
       "id": "ostrich",
@@ -210,10 +216,11 @@
       },
       "catalog_id": "ostrich",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Ostrich",
-      "core": false
+      "core": false,
+      "presence_url": "https://www.nczoo.org/wildlife/animals/ostrich"
     }
   ],
   "content_mode": "curated",
@@ -235,7 +242,7 @@
     "western_lowland_gorilla",
     "african_lion"
   ],
-  "research_notes": "[2026-08-23] Official-source Wave 2b public list pass (nczoo.org/wildlife/animals).",
+  "research_notes": "[2026-08-23] Official-source Wave 2b public list pass (nczoo.org/wildlife/animals). [2026-11-30] Top-10 Honolulu pass: every find sourced to an nczoo.org/wildlife/animals/ page; nczoo.org/visit/asia gives the Asia opening date (March 1, 2027).",
   "list_confidence": "audited",
   "do_not_list": [
     {
@@ -279,7 +286,9 @@
   "presence_sources": [
     "https://www.nczoo.org/wildlife/animals",
     "https://www.nczoo.org/experiences",
-    "https://www.nczoo.org/"
+    "https://www.nczoo.org/",
+    "https://www.nczoo.org/visit/asia",
+    "https://www.nczoo.org/wildlife/animals/"
   ],
   "bonus_hunt": {
     "tagline": "North Carolina bonus · Africa loop",

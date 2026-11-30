@@ -43,10 +43,11 @@
       },
       "catalog_id": "sumatran-tiger",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Sumatran tiger",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.phoenixzoo.org/explore/animals/sumatran-tiger-2/"
     },
     {
       "id": "orangutan",
@@ -71,10 +72,11 @@
       },
       "catalog_id": "orangutan",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Orangutan",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.phoenixzoo.org/explore/animals/bornean-orangutan/"
     },
     {
       "id": "african_penguin",
@@ -99,10 +101,11 @@
       },
       "catalog_id": "african-penguin",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "African penguin",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.phoenixzoo.org/explore/animals/african-penguin/"
     },
     {
       "id": "cheetah",
@@ -126,10 +129,11 @@
       },
       "catalog_id": "cheetah",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Cheetah",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.phoenixzoo.org/explore/animals/cheetah-2/"
     },
     {
       "id": "african_lion",
@@ -154,10 +158,11 @@
       },
       "catalog_id": "african-lion",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "African lion",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.phoenixzoo.org/explore/animals/african-lion/"
     },
     {
       "id": "two_toed_sloth",
@@ -181,10 +186,11 @@
       },
       "catalog_id": "two-toed-sloth",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Two-toed sloth",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.phoenixzoo.org/explore/animals/linnes-two-toed-sloth/"
     },
     {
       "id": "zebra",
@@ -209,11 +215,12 @@
       },
       "catalog_id": "zebra",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Zebra",
       "core": false,
-      "presence_note": "Official: Grevy's Zebra."
+      "presence_note": "Official: Grevy's Zebra.",
+      "presence_url": "https://www.phoenixzoo.org/explore/animals/grevyszebra/"
     },
     {
       "id": "reticulated_giraffe",
@@ -238,11 +245,12 @@
       },
       "catalog_id": "reticulated-giraffe",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Giraffe",
       "core": false,
-      "presence_note": "Official animals page: Masai Giraffe. Soft Giraffe."
+      "presence_note": "Official animals page: Masai Giraffe. Soft Giraffe.",
+      "presence_url": "https://www.phoenixzoo.org/explore/animals/masai-giraffe/"
     }
   ],
   "content_mode": "curated",
@@ -264,7 +272,7 @@
     "orangutan",
     "african_penguin"
   ],
-  "research_notes": "[2026-08-23] Wave 2b: official per-species pages; index says not all animals are shown. No invented verify date.",
+  "research_notes": "[2026-08-23] Wave 2b: official per-species pages; index says not all animals are shown. No invented verify date. [2026-11-30] Top-10 Honolulu pass: every find sourced to a phoenixzoo.org/explore/animals/ page; Asian elephant page confirms the caveat.",
   "list_confidence": "partial",
   "do_not_list": [
     {
@@ -314,7 +322,8 @@
     "https://www.phoenixzoo.org/explore/animals/",
     "https://www.phoenixzoo.org/explore/animals/sumatran-tiger-2/",
     "https://www.phoenixzoo.org/explore/animals/african-penguin/",
-    "https://www.phoenixzoo.org/explore/animals/bornean-orangutan/"
+    "https://www.phoenixzoo.org/explore/animals/bornean-orangutan/",
+    "https://www.phoenixzoo.org/explore/animals/asian-elephant-2/"
   ],
   "bonus_hunt": {
     "tagline": "Phoenix bonus · tiger + orangutan + African penguin",
