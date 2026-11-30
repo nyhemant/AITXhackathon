@@ -2095,7 +2095,8 @@ SEO_TITLE_LABELS = {
     "cal-academy": "San Francisco Science Museum Scavenger Hunt: Cal Academy",
     # 2026-11-16 unfreeze (A): one page per big query; facts in weekly-2026-11-16/evidence-v1.md.
     "museum-of-science-industry-chi": "Chicago Science Museum Scavenger Hunt: Griffin MSI",
-    "national-aquarium-baltimore": "Washington DC Aquarium Printable Scavenger Hunt",
+    # 2026-11-30: honest about Baltimore, keeps "DC" (no "Printable": it would run to 61 chars).
+    "national-aquarium-baltimore": "National Aquarium Baltimore Scavenger Hunt, Near DC",
     "aquarium-of-the-pacific": "Los Angeles Aquarium Scavenger Hunt: Aquarium of the Pacific",
     "amnh": "AMNH Printable Scavenger Hunt: Museum of Natural History",
     "california-science-center": "LA Science Museum Scavenger Hunt: California Science Center",
@@ -2343,7 +2344,7 @@ def seo_hunt_label(v: dict) -> str:
 # 2026-11-16 (pulled forward from Nov 24; freeze lifted Nov 15): the 12 scavenger-hunt
 # TEST pages add "Printable" to the search title only (H1, LD and the 12 comparison
 # pages are unchanged). Judge with the rest of the test around 2026-12-10.
-SCAV_PRINTABLE_TITLE_SLUGS = TEST_SLUGS
+SCAV_PRINTABLE_TITLE_SLUGS = TEST_SLUGS - {"national-aquarium-baltimore"}  # 2026-11-30 Baltimore title fits 60 only without it
 
 
 def printable_title_label(label: str) -> str:
