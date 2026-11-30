@@ -24,7 +24,7 @@ TEST_TITLES = {
     "amnh": "AMNH Printable Scavenger Hunt: Museum of Natural History",  # query page 2026-11-16
     "nashville-adventure-science": "Adventure Science Center Printable Scavenger Hunt for Kids",
     "air-and-space": "Air and Space & Udvar-Hazy Printable Scavenger Hunt for Kids",
-    "national-aquarium-baltimore": "Washington DC Aquarium Printable Scavenger Hunt · KidZooKit",  # query page 2026-11-23
+    "national-aquarium-baltimore": "National Aquarium Baltimore Scavenger Hunt, Near DC",  # honest Baltimore title 2026-11-30
     "shedd-aquarium": "Shedd Aquarium Printable Scavenger Hunt for Kids · KidZooKit",
     "lincoln-park-zoo": "Lincoln Park Zoo Printable Scavenger Hunt · KidZooKit",
     "toronto-zoo": "Toronto Zoo Printable Scavenger Hunt for Kids · KidZooKit",
@@ -50,6 +50,9 @@ COMPARISON_SHA256 = {
     "banff": "30b1bfc7a7a4b6e4d061ca90d0296d2004e63c7e37f363510c83ea4008076cd3",
     "sequoia": "298da361664a6626a71048c54ba79c6ddd96ba9a7dd3d9449993261c991668cf",
 }
+
+# 2026-11-30: the honest Baltimore title ("..., Near DC") only fits 60 chars without "Printable".
+NO_PRINTABLE = {"national-aquarium-baltimore"}
 
 FREE_RE = re.compile(r"\b(free|no-cost)\b", re.IGNORECASE)
 WE_RE = re.compile(r"\b(we|our|us)\b", re.IGNORECASE)
@@ -79,7 +82,8 @@ class ScavPrintableTitles(unittest.TestCase):
                 self.assertEqual(_one(page, r'<meta property="og:title" content="([^"]*)"'), want)
                 self.assertEqual(_one(page, r'<meta name="twitter:title" content="([^"]*)"'), want)
                 self.assertLessEqual(len(want), 60)
-                self.assertIn("Printable Scavenger Hunt", want)
+                if slug not in NO_PRINTABLE:
+                    self.assertIn("Printable Scavenger Hunt", want)
                 self.assertIsNone(FREE_RE.search(want))
                 self.assertIsNone(WE_RE.search(want))
                 self.assertNotIn("Printable", _one(page, r"<h1[^>]*>(.*?)</h1>"))
