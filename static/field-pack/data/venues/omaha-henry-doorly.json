@@ -11,7 +11,7 @@
   "own_public_cams": false,
   "verified_by": "research",
   "status": "partial",
-  "tagline": "Starter zoo-side list: African elephants, Hubbard gorillas, then orangutans — no aquarium cards.",
+  "tagline": "Starter list: African elephants, Hubbard gorillas, then Bornean orangutans — no aquarium cards.",
   "practical": {
     "typical_duration": "full day ideal; half day if you pick two worlds",
     "ticket_note": "One of the great Midwest zoo days — arrive at open.",
@@ -41,10 +41,11 @@
       },
       "catalog_id": "african-elephant",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "African elephant",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.omahazoo.com/scott-african-grasslands"
     },
     {
       "id": "western_lowland_gorilla",
@@ -68,10 +69,11 @@
       },
       "catalog_id": "western-lowland-gorilla",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Western lowland gorilla",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.omahazoo.com/hubbard-gorilla-valley"
     },
     {
       "id": "orangutan",
@@ -96,10 +98,11 @@
       },
       "catalog_id": "orangutan",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Orangutan",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.omahazoo.com/hubbard-orangutan-forest"
     },
     {
       "id": "cheetah",
@@ -123,10 +126,11 @@
       },
       "catalog_id": "cheetah",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Cheetah",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.omahazoo.com/scott-african-grasslands"
     },
     {
       "id": "african_lion",
@@ -151,11 +155,12 @@
       },
       "catalog_id": "african-lion",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Lion",
       "core": true,
-      "presence_note": "Official: African lions. Soft Lion."
+      "presence_note": "Official: African lions. Soft Lion.",
+      "presence_url": "https://www.omahazoo.com/scott-african-grasslands"
     },
     {
       "id": "reticulated_giraffe",
@@ -180,11 +185,12 @@
       },
       "catalog_id": "reticulated-giraffe",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Giraffe",
       "core": true,
-      "presence_note": "Official grasslands: giraffes. Soft Giraffe."
+      "presence_note": "Official grasslands: giraffes. Soft Giraffe.",
+      "presence_url": "https://www.omahazoo.com/giraffeencounter"
     },
     {
       "id": "zebra",
@@ -209,11 +215,12 @@
       },
       "catalog_id": "zebra",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Zebra",
       "core": false,
-      "presence_note": "Official: plains zebra."
+      "presence_note": "Official: plains zebra.",
+      "presence_url": "https://www.omahazoo.com/scott-african-grasslands"
     },
     {
       "id": "ostrich",
@@ -237,10 +244,11 @@
       },
       "catalog_id": "ostrich",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Ostrich",
-      "core": false
+      "core": false,
+      "presence_url": "https://www.omahazoo.com/scott-african-grasslands"
     },
     {
       "id": "ring_tailed_lemur",
@@ -265,10 +273,11 @@
       },
       "catalog_id": "ring-tailed-lemur",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Ring-tailed lemur",
-      "core": false
+      "core": false,
+      "presence_url": "https://www.omahazoo.com/hubbard-expedition-madagascar"
     },
     {
       "id": "two_toed_sloth",
@@ -292,11 +301,12 @@
       },
       "catalog_id": "two-toed-sloth",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Two-toed sloth",
       "core": false,
-      "presence_note": "Official adopt list: Hoffmann's Two-toed Sloth in Kingdoms of the Night (zoo-side nocturnal)."
+      "presence_note": "Official adopt list: Hoffmann's Two-toed Sloth in Kingdoms of the Night (zoo-side nocturnal).",
+      "presence_url": "https://foundation.omahazoo.com/give/adopt-an-animal"
     }
   ],
   "content_mode": "curated",
@@ -313,7 +323,7 @@
     "Snack when needed",
     "Leave while happy"
   ],
-  "research_notes": "[2026-08-23] Wave 2b: zoo-side exhibit pages only. Scott Aquarium shark/penguin/stingray dropped. No invented verify date.",
+  "research_notes": "[2026-08-23] Wave 2b: zoo-side exhibit pages only. Scott Aquarium shark/penguin/stingray dropped. No invented verify date. [2026-11-30] Top-10 Honolulu pass: every find sourced to omahazoo.com exhibit pages (Scott African Grasslands, Hubbard Gorilla Valley, Hubbard Orangutan Forest, Hubbard Expedition Madagascar, Giraffe Encounter); Hoffmann's two-toed sloths in Mahoney Kingdoms of the Night per the Omaha Zoo Foundation adopt list.",
   "list_confidence": "partial",
   "do_not_list": [
     {
@@ -357,7 +367,10 @@
     "https://www.omahazoo.com/scott-african-grasslands",
     "https://www.omahazoo.com/hubbard-gorilla-valley",
     "https://www.omahazoo.com/hubbard-orangutan-forest",
-    "https://www.omahazoo.com/plan-your-visit"
+    "https://www.omahazoo.com/plan-your-visit",
+    "https://www.omahazoo.com/hubbard-expedition-madagascar",
+    "https://www.omahazoo.com/giraffeencounter",
+    "https://foundation.omahazoo.com/give/adopt-an-animal"
   ],
   "bonus_hunt": {
     "tagline": "Omaha bonus · Grasslands + Hubbard apes (zoo-side)",

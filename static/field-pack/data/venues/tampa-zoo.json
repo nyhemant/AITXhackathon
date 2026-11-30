@@ -12,7 +12,7 @@
   "last_verified": "2026-08-23",
   "verified_by": "research",
   "status": "verified",
-  "tagline": "African elephants, then African penguins and a Queensland koala — pygmy hippos, not Nile.",
+  "tagline": "Starter list: African elephants, then African penguins and a Queensland koala — pygmy hippos, not Nile.",
   "practical": {
     "typical_duration": "half day",
     "ticket_note": "Check zootampa.org for manatee status.",
@@ -44,10 +44,11 @@
       },
       "catalog_id": "african-elephant",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "African elephant",
-      "core": true
+      "core": true,
+      "presence_url": "https://zootampa.org/animals/african-elephant-3/"
     },
     {
       "id": "african_penguin",
@@ -72,10 +73,11 @@
       },
       "catalog_id": "african-penguin",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "African penguin",
-      "core": true
+      "core": true,
+      "presence_url": "https://zootampa.org/animals/african-penguin/"
     },
     {
       "id": "koala",
@@ -99,10 +101,11 @@
       },
       "catalog_id": "koala",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Koala",
-      "core": true
+      "core": true,
+      "presence_url": "https://zootampa.org/animals/koala/"
     },
     {
       "id": "orangutan",
@@ -127,10 +130,11 @@
       },
       "catalog_id": "orangutan",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Orangutan",
-      "core": true
+      "core": true,
+      "presence_url": "https://zootampa.org/animals/bornean-orangutans/"
     },
     {
       "id": "caribbean_flamingo",
@@ -155,10 +159,11 @@
       },
       "catalog_id": "caribbean-flamingo",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Caribbean flamingo",
-      "core": true
+      "core": true,
+      "presence_url": "https://zootampa.org/animals/caribbean-flamingos/"
     },
     {
       "id": "galapagos_tortoise",
@@ -182,10 +187,11 @@
       },
       "catalog_id": "galapagos-tortoise",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Galápagos tortoise",
-      "core": true
+      "core": true,
+      "presence_url": "https://zootampa.org/animals/giant-tortoise/"
     },
     {
       "id": "ring_tailed_lemur",
@@ -210,10 +216,11 @@
       },
       "catalog_id": "ring-tailed-lemur",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Ring-tailed lemur",
-      "core": false
+      "core": false,
+      "presence_url": "https://zootampa.org/animals/ring-tailed-lemur/"
     },
     {
       "id": "reticulated_giraffe",
@@ -238,11 +245,12 @@
       },
       "catalog_id": "reticulated-giraffe",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Giraffe",
       "core": false,
-      "presence_note": "Official animals list: Masai Giraffe. Soft Giraffe."
+      "presence_note": "Official animals list: Masai Giraffe. Soft Giraffe.",
+      "presence_url": "https://zootampa.org/animals/masai-giraffe/"
     }
   ],
   "content_mode": "curated",
@@ -264,7 +272,7 @@
     "african_penguin",
     "koala"
   ],
-  "research_notes": "[2026-08-23] Official-source Wave 2b public list pass (zootampa.org/visit/animals). Manatee/Florida panther omitted — no published cards.",
+  "research_notes": "[2026-08-23] Official-source Wave 2b public list pass (zootampa.org/visit/animals). Manatee/Florida panther omitted — no published cards. [2026-11-30] Top-10 Honolulu pass: every find sourced to a zootampa.org/animals/ page; pygmy hippopotamus page confirms the caveat.",
   "list_confidence": "audited",
   "do_not_list": [
     {
@@ -306,7 +314,9 @@
   ],
   "presence_sources": [
     "https://zootampa.org/visit/animals/",
-    "https://zootampa.org/"
+    "https://zootampa.org/",
+    "https://zootampa.org/animals/",
+    "https://zootampa.org/animals/pygmy-hippopotamus/"
   ],
   "bonus_hunt": {
     "tagline": "ZooTampa bonus · elephant + penguin + koala",

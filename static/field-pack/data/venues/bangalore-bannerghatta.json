@@ -12,7 +12,7 @@
   "last_verified": "2026-08-23",
   "verified_by": "research",
   "status": "verified",
-  "tagline": "Cheetah, zebra, and ostrich from the official adopt list — Asian elephants and Bengal tigers.",
+  "tagline": "Starter list: cheetah, zebra, and ostrich from the official adopt list — Asian elephants and Bengal tigers.",
   "practical": {
     "typical_duration": "half day",
     "ticket_note": "Safari slots sell out — check times.",
@@ -43,10 +43,11 @@
       },
       "catalog_id": "cheetah",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Cheetah",
-      "core": true
+      "core": true,
+      "presence_url": "https://bannerughattabiopark.org/adopt.html"
     },
     {
       "id": "zebra",
@@ -71,10 +72,11 @@
       },
       "catalog_id": "zebra",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Zebra",
-      "core": true
+      "core": true,
+      "presence_url": "https://bannerughattabiopark.org/adopt.html"
     },
     {
       "id": "ostrich",
@@ -98,10 +100,11 @@
       },
       "catalog_id": "ostrich",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Ostrich",
-      "core": true
+      "core": true,
+      "presence_url": "https://bannerughattabiopark.org/adopt.html"
     },
     {
       "id": "african_lion",
@@ -126,11 +129,12 @@
       },
       "catalog_id": "african-lion",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Lion",
       "core": true,
-      "presence_note": "Official adopt list: Lion (species unstated). Soft Lion."
+      "presence_note": "Official adopt list: Lion (species unstated). Soft Lion.",
+      "presence_url": "https://bannerughattabiopark.org/safari.html"
     },
     {
       "id": "reticulated_giraffe",
@@ -155,11 +159,12 @@
       },
       "catalog_id": "reticulated-giraffe",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Giraffe",
       "core": true,
-      "presence_note": "Official adopt list: Giraffe. Soft Giraffe."
+      "presence_note": "Official adopt list: Giraffe. Soft Giraffe.",
+      "presence_url": "https://bannerughattabiopark.org/adopt.html"
     },
     {
       "id": "nile_hippo",
@@ -184,11 +189,12 @@
       },
       "catalog_id": "nile-hippo",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-11-30",
+      "presence_source": "official_site_page",
       "display_label": "Hippo",
       "core": true,
-      "presence_note": "Official adopt list: Hippopotamus. Soft Hippo."
+      "presence_note": "Official adopt list: Hippopotamus. Soft Hippo.",
+      "presence_url": "https://bannerughattabiopark.org/adopt.html"
     }
   ],
   "content_mode": "curated",
@@ -209,7 +215,7 @@
     "zebra",
     "ostrich"
   ],
-  "research_notes": "[2026-08-23] Official-source Wave 3b public list pass (bannerughattabiopark.org adopt + safari + elephant care).",
+  "research_notes": "[2026-08-23] Official-source Wave 3b public list pass (bannerughattabiopark.org adopt + safari + elephant care). [2026-11-30] Top-10 Honolulu pass: finds sourced to bannerughattabiopark.org adopt.html (cheetah, zebra, common ostrich, giraffe, hippopotamus) and safari.html (Lion Safari). The bannerghattabiologicalpark.org domain no longer answers.",
   "list_confidence": "audited",
   "do_not_list": [
     {
@@ -306,7 +312,8 @@
   "presence_sources": [
     "https://bannerughattabiopark.org/adopt.html",
     "https://bannerughattabiopark.org/safari.html",
-    "https://bannerughattabiopark.org/elephant_care_centre.html"
+    "https://bannerughattabiopark.org/elephant_care_centre.html",
+    "https://bannerughattabiopark.org/"
   ],
   "bonus_hunt": {
     "tagline": "Bannerghatta bonus · cheetah + zebra + ostrich",
