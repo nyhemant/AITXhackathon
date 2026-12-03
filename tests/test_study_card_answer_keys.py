@@ -265,7 +265,7 @@ class StudyCardAnswerKeyTests(unittest.TestCase):
         for card_id, level, deck in decks:
             self.assertIsNotNone(deck, f"{card_id}/{level}")
             self.assertEqual(validate_deck(deck), [])
-            want = 5 if card_id == "stingray" and level in ("hard", "zoologist") else STUDY_SLOTS
+            want = 5 if card_id == "stingray" and level == "zoologist" else STUDY_SLOTS
             self.assertEqual(len(deck["questions"]), want)
 
     def test_slot_rotation_maps_correct_letter_without_dropping_texts(self):
@@ -294,7 +294,7 @@ class StudyCardAnswerKeyTests(unittest.TestCase):
 
     def test_overall_correct_b_is_not_a_majority(self):
         letters = [q["correct"] for _, _, deck in _decks() for q in deck["questions"]]
-        self.assertEqual(len(letters), 1220)
+        self.assertEqual(len(letters), 1225)
         share_b = letters.count("B") / len(letters)
         self.assertLessEqual(
             share_b,

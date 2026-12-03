@@ -378,7 +378,7 @@ class TortoiseZoologistStudyCardTests(unittest.TestCase):
         self.assertIn("Zoologist", html)
         self.assertIn('data-study-pick="zoologist"', html)
         self.assertIn("study-card.js?v=15", html)
-        self.assertIn("study-cards-data.js?v=11", html)
+        self.assertIn("study-cards-data.js?v=12", html)
         print_tpl = study_print_html_for("galapagos-tortoise")
         self.assertIn("Junior Ranger", print_tpl)
         self.assertIn("Learn first: quick tips (Junior Ranger)", print_tpl)

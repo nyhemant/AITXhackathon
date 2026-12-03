@@ -53,7 +53,7 @@ STUDY_DATA_JS = FP / "js" / "study-cards-data.js"
 STUDY_JS = FP / "js" / "study-card.js"
 PRINT_KIT = FP / "js" / "print-kit.js"
 
-HARD_SLOTS = 5
+HARD_SLOTS = 10  # 5 -> 10 on 2026-12-03 (sourced slots 6-10)
 
 HARD_STEMS = (
     'Where do scientists place stingrays in the fish family tree?',
@@ -134,11 +134,11 @@ class StingrayHardStudyCardTests(unittest.TestCase):
         self.assertEqual(len(deck["questions"]), HARD_SLOTS)
         self.assertEqual(validate_deck(deck), [])
         letters = [q["correct"] for q in deck["questions"]]
-        self.assertEqual(letters, [target_letter_for_slot(i) for i in range(1, 6)])
-        self.assertEqual(letters, ["A", "B", "C", "A", "B"])
-        self.assertEqual(letters.count("A"), 2)
-        self.assertEqual(letters.count("B"), 2)
-        self.assertEqual(letters.count("C"), 1)
+        self.assertEqual(letters, [target_letter_for_slot(i) for i in range(1, HARD_SLOTS + 1)])
+        self.assertEqual(letters[:5], ["A", "B", "C", "A", "B"])
+        self.assertEqual(letters.count("A"), 4)
+        self.assertEqual(letters.count("B"), 3)
+        self.assertEqual(letters.count("C"), 3)
 
     def test_validate_deck_allows_empty_teach_only_for_hard(self):
         easy = study_deck_for("stingray", "easy")
@@ -155,9 +155,9 @@ class StingrayHardStudyCardTests(unittest.TestCase):
     def test_hard_slots_and_copy_are_locked(self):
         deck = study_deck_for("stingray", "hard")
         questions = deck["questions"]
-        self.assertEqual([q["slot"] for q in questions], list(range(1, 6)))
-        self.assertEqual([q["id"] for q in questions], list(HARD_IDS))
-        self.assertEqual([q["stem"] for q in questions], list(HARD_STEMS))
+        self.assertEqual([q["slot"] for q in questions], list(range(1, HARD_SLOTS + 1)))
+        self.assertEqual([q["id"] for q in questions][:5], list(HARD_IDS))
+        self.assertEqual([q["stem"] for q in questions][:5], list(HARD_STEMS))
         for q in questions:
             self.assertEqual(len(q["choices"]), 3)
             self.assertEqual(len(set(q["choices"])), 3)
@@ -290,7 +290,7 @@ class StingrayHardStudyCardTests(unittest.TestCase):
         hard = payload["stingray"]["levels"]["hard"]
         self.assertGreaterEqual(len(hard["teach"]), 2)
         self.assertEqual(len(hard["questions"]), HARD_SLOTS)
-        self.assertEqual([q["id"] for q in hard["questions"]], list(HARD_IDS))
+        self.assertEqual([q["id"] for q in hard["questions"]][:5], list(HARD_IDS))
         self.assertIn("zoologist", payload["stingray"]["levels"])
         self.assertGreaterEqual(len(payload["stingray"]["levels"]["zoologist"]["teach"]), 2)
         data_js = STUDY_DATA_JS.read_text(encoding="utf-8")
@@ -338,7 +338,7 @@ class StingrayHardStudyCardTests(unittest.TestCase):
         self.assertIn("Park Ranger", hard_html)
         self.assertIn("Junior Ranger", hard_html)
         self.assertIn("Zoologist", hard_html)
-        self.assertIn("5 questions", hard_html)
+        self.assertIn("10 questions", hard_html)
         self.assertIn("data-pending", hard_html)
 
 

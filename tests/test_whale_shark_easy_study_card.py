@@ -284,7 +284,7 @@ class WhaleSharkEasyStudyCardTests(unittest.TestCase):
         self.assertNotIn("card-print-note", main)
         self.assertIn("study-card.js?v=24", html)
         self.assertIn("study-card.css?v=21", html)
-        self.assertIn("study-cards-data.js?v=11", html)
+        self.assertIn("study-cards-data.js?v=12", html)
         self.assertIn('id="study-card-data"', html)
         self.assertIn('"level_label": "Junior Ranger"', html)
         self.assertIn('"id": "whale-shark"', html)

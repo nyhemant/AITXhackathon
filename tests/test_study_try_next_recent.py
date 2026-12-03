@@ -290,7 +290,7 @@ class StudyTryNextRecentTests(unittest.TestCase):
         self.assertIn(f'STUDY_CARD_JS_VER = "{STUDY_CARD_JS_VER}"', seo)
         self.assertIn(f'STUDY_CARDS_DATA_JS_VER = "{STUDY_CARDS_DATA_JS_VER}"', seo)
         self.assertEqual(STUDY_CARD_JS_VER, "24")
-        self.assertEqual(STUDY_CARDS_DATA_JS_VER, "11")
+        self.assertEqual(STUDY_CARDS_DATA_JS_VER, "12")
 
     def test_js_helper_runtime_matches_python(self):
         node = shutil.which("node")
