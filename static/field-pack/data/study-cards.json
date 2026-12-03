@@ -17880,6 +17880,71 @@
             ],
             "correct": "B",
             "why": "Wikipedia: buried rays often switch to spiracles so they can ventilate without pulling sandy water through the mouth. Spiracles move less volume than the mouth path, but enough while waiting in ambush."
+          },
+          {
+            "slot": 6,
+            "id": "barb-is-a-scale",
+            "title": "Barb secret",
+            "stem": "What is a stingray’s tail barb made from?",
+            "choices": [
+              "A bone that grows out of its backbone",
+              "A hardened bundle of hair, like a horn",
+              "A changed skin scale — the tooth-like kind sharks and rays have"
+            ],
+            "correct": "C",
+            "why": "The Shark Lab at California State University, Long Beach explains that the barb is a modified scale called a dermal denticle. Sharks and rays are covered in these tooth-like scales."
+          },
+          {
+            "slot": 7,
+            "id": "two-stingers",
+            "title": "Spare stinger",
+            "stem": "Why might a stingray sometimes have two stingers at once?",
+            "choices": [
+              "Stingers are shed and replaced, so a new one can grow in before the old one drops",
+              "It grows one extra stinger every birthday",
+              "Two stingrays got stuck together"
+            ],
+            "correct": "A",
+            "why": "The Smithsonian’s National Zoo says stingray spines are constantly being shed and replaced. A ray can sometimes have two stingers while a new one grows in to replace the older one."
+          },
+          {
+            "slot": 8,
+            "id": "spine-like-fingernail",
+            "title": "Like a fingernail",
+            "stem": "Some aquariums trim stingray spines. Why doesn’t trimming hurt the ray?",
+            "choices": [
+              "Stingrays cannot feel anything anywhere",
+              "The spine has no nerves, like a fingernail, and grows back",
+              "The spine is made of soft jelly"
+            ],
+            "correct": "B",
+            "why": "The CSULB Shark Lab says stingray spines are like fingernails: they lack nerves and grow back, so aquariums can clip them without pain or injury to the ray. Not every zoo trims them. The Smithsonian’s National Zoo does not, and visitors there cannot touch its rays."
+          },
+          {
+            "slot": 9,
+            "id": "batoid-cousins",
+            "title": "Ray cousins",
+            "stem": "Stingrays belong to a group called batoids. Which animals are their batoid cousins?",
+            "choices": [
+              "Dolphins, whales and seals",
+              "Sea turtles, crabs and clams",
+              "Skates, guitarfish, sawfishes and electric rays"
+            ],
+            "correct": "C",
+            "why": "The CSULB Shark Lab groups stingrays with the batoids, alongside guitarfish, sawfishes, electric rays and skates. Stingrays are often called “flattened sharks” because they are close cousins of sharks."
+          },
+          {
+            "slot": 10,
+            "id": "round-vs-whiptail",
+            "title": "Round or whip-tailed",
+            "stem": "How are round stingrays different from whip-tailed stingrays?",
+            "choices": [
+              "Round stingrays are smaller, with shorter tails and real tail fins",
+              "Round stingrays live only in deserts",
+              "Round stingrays have feathers instead of skin"
+            ],
+            "correct": "A",
+            "why": "Britannica Kids says whip-tailed stingrays have slim, often long, whiplike tails, while round stingrays are much smaller, with relatively short tails and well-developed tail fins."
           }
         ]
       },

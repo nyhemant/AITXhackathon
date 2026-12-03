@@ -399,7 +399,7 @@ def qr_welcome_tag(defer: bool = False) -> str:
 PRINT_KIT_JS_VER = "25"
 STUDY_CARD_JS_VER = "24"
 STUDY_CARD_CSS_VER = "21"
-STUDY_CARDS_DATA_JS_VER = "11"
+STUDY_CARDS_DATA_JS_VER = "12"
 VIEWPORT = "width=device-width, initial-scale=1, viewport-fit=cover"
 MISSION_CSS_VER = "23"
 FP_ANALYTICS_JS_VER = "2"

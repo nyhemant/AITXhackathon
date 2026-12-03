@@ -87,7 +87,7 @@ class StudyLevelTeachTests(unittest.TestCase):
                 if watch_at >= 0:
                     self.assertLess(watch_at, teach_at)
                 self.assertIn("Learn first: quick tips", primary)
-                self.assertIn("study-cards-data.js?v=11", html)
+                self.assertIn("study-cards-data.js?v=12", html)
                 self.assertIn("study-card.js?v=24", html)
                 self.assertIn("study-card.css?v=21", html)
                 self.assertEqual(html.count('class="study-teach"'), 1)
