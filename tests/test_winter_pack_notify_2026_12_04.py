@@ -23,7 +23,7 @@ FROZEN_24 = (
 )
 PAY = re.compile(r"checkout|pre-?order|stripe|payment|paypal|buy now|price-collection", re.I)
 WE = re.compile(r"\b(we|our|us)\b", re.I)
-SCRIPT = 'src="/field-pack/js/winter-pack-notify-v2.js?v=1"'
+SCRIPT = 'src="/field-pack/js/winter-pack-notify-v2.js?v=2"'
 
 
 class WinterPackNotify(unittest.TestCase):
