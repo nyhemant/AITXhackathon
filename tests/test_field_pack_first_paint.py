@@ -6,7 +6,7 @@ from pathlib import Path
 FP = Path(__file__).resolve().parents[1] / "static" / "field-pack"
 ORDER = ["shell.js", "qr-welcome.js", "fp-analytics.js", "places-data.js", "catalog.js",
          "print-maps.js", "print-kit.js", "mission-pilots.js", "landing-map.js", "landing-hook.js",
-         "aotd.js", "winter-pack-notify-v1.js"]
+         "aotd.js", "winter-pack-notify-v2.js"]
 
 
 class FieldPackFirstPaintTests(unittest.TestCase):

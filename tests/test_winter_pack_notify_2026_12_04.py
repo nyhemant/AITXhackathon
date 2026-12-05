@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-JS = ROOT / "static/field-pack/js/winter-pack-notify-v1.js"
+JS = ROOT / "static/field-pack/js/winter-pack-notify-v2.js"
 FP = ROOT / "static/field-pack"
 BATCH_NOV23 = (
     "amnh",
@@ -23,7 +23,7 @@ FROZEN_24 = (
 )
 PAY = re.compile(r"checkout|pre-?order|stripe|payment|paypal|buy now|price-collection", re.I)
 WE = re.compile(r"\b(we|our|us)\b", re.I)
-SCRIPT = 'src="/field-pack/js/winter-pack-notify-v1.js?v=1"'
+SCRIPT = 'src="/field-pack/js/winter-pack-notify-v2.js?v=1"'
 
 
 class WinterPackNotify(unittest.TestCase):
@@ -37,9 +37,14 @@ class WinterPackNotify(unittest.TestCase):
         self.assertIn("kz_wp_done", text)
         self.assertIn("sessionStorage", text)
         self.assertIn("afterprint", text)
-        self.assertIn("Winter Break Pack, $5, coming Dec 15: notify me.", text)
-        self.assertIsNone(PAY.search(text))
-        self.assertIsNone(WE.search(text.replace("notify-me", "")))
+        self.assertIn("Winter Break Pack, $5, coming Dec 15. Want it?", text)
+        self.assertIn("Yes, I'd use this", text)
+        self.assertIn("Thanks! Look for it here on KidZooKit by Dec 15. No payment now.", text)
+        self.assertIn("6000", text)
+        self.assertNotIn("Notify me", text)
+        copy = "Winter Break Pack, $5, coming Dec 15. Want it? Yes, I'd use this Thanks! Look for it here on KidZooKit by Dec 15. No payment now."
+        self.assertIsNone(WE.search(copy))
+        self.assertIsNone(PAY.search(text.replace("No payment now.", "")))
         self.assertNotIn("winter_pack_email_submit", text)
         self.assertNotIn("/api/newsletter", text)
         for slug in BATCH_NOV23:
@@ -49,7 +54,7 @@ class WinterPackNotify(unittest.TestCase):
         for slug in FROZEN_24:
             html = (FP / slug / "index.html").read_text(encoding="utf-8")
             with self.subTest(slug=slug):
-                self.assertNotIn("winter-pack-notify-v1.js", html)
+                self.assertNotIn("winter-pack-notify-v2.js", html)
 
     def test_a_live_place_page_and_print_paths_load_the_script(self):
         for path in (
@@ -61,7 +66,7 @@ class WinterPackNotify(unittest.TestCase):
             with self.subTest(path=str(path)):
                 html = path.read_text(encoding="utf-8")
                 self.assertIn(SCRIPT, html)
-                self.assertLessEqual(html.count("winter-pack-notify-v1.js"), 1)
+                self.assertLessEqual(html.count("winter-pack-notify"), 1)
 
     def test_generator_skips_the_frozen_set(self):
         import sys

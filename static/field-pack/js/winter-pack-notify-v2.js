@@ -1,10 +1,9 @@
 /**
- * Winter Break Hunt Pack demand signal (2026-12-04).
+ * Winter Break Hunt Pack demand signal (2026-12-04, honesty follow-up).
  * After a hunt is printed or a printable PDF is downloaded, show a small
- * dismissible "notify me" card. GA4 event: winter_pack_notify.
- * No purchase flow or email capture (the weekly list would not be a
- * one-shot pack notice, and Kit has no pack tag in the existing config).
- * Hidden in print. Never runs on the Nov 23 batch place pages.
+ * dismissible card. A "Yes, I'd use this" tap fires GA4 winter_pack_notify,
+ * then a short thanks line (no email, no purchase flow). Hidden in print.
+ * Never runs on the Nov 23 batch place pages.
  */
 (function () {
   "use strict";
@@ -17,6 +16,7 @@
   };
   var SS_SEEN = "kz_wp_seen";
   var LS_DONE = "kz_wp_done";
+  var THANKS_MS = 6000;
   var PRINT_EVENTS = {
     mission_printed: 1,
     printable_download: 1,
@@ -24,6 +24,7 @@
   };
   var pendingPrint = false;
   var shown = false;
+  var hideTimer = 0;
 
   function pathOnly() {
     try {
@@ -107,27 +108,90 @@
     css.id = "kz-winter-pack-css";
     css.textContent =
       "#kz-winter-pack{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom, 0px));z-index:91;width:auto;max-width:420px;margin:0 auto;padding:12px 44px 12px 14px;box-sizing:border-box;border:2px solid #0f5c5c;border-radius:14px;background:#fffdf7;box-shadow:0 6px 20px rgba(21,34,56,.2);color:#152238;font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",system-ui,sans-serif}" +
-      "body.has-hunt-sticky #kz-winter-pack{bottom:calc(84px + env(safe-area-inset-bottom, 0px))}" +
-      "body.has-kz-nl-print #kz-winter-pack{bottom:calc(120px + env(safe-area-inset-bottom, 0px))}" +
       "#kz-winter-pack p{margin:0 0 8px;font-size:1rem;line-height:1.35;color:#152238}" +
-      "#kz-winter-pack .kz-wp-notify{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:8px 16px;border:2px solid #0a4545;border-radius:10px;background:#0f5c5c;color:#fff;font-size:16px;font-weight:700;line-height:1.2;cursor:pointer}" +
-      "#kz-winter-pack .kz-wp-notify:hover{background:#0a4545}" +
-      "#kz-winter-pack .kz-wp-notify:focus-visible,#kz-winter-pack .kz-wp-x:focus-visible{outline:3px solid #ffcf5a;outline-offset:2px}" +
+      "#kz-winter-pack p:last-of-type{margin-bottom:0}" +
+      "#kz-winter-pack .kz-wp-yes{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:8px 16px;border:2px solid #0a4545;border-radius:10px;background:#0f5c5c;color:#fff;font-size:16px;font-weight:700;line-height:1.2;cursor:pointer}" +
+      "#kz-winter-pack .kz-wp-yes:hover{background:#0a4545}" +
+      "#kz-winter-pack .kz-wp-yes:focus-visible,#kz-winter-pack .kz-wp-x:focus-visible{outline:3px solid #ffcf5a;outline-offset:2px}" +
       "#kz-winter-pack .kz-wp-x{position:absolute;top:2px;right:2px;min-width:44px;min-height:44px;border:0;background:transparent;color:#3d4f6f;font-size:1.4rem;line-height:1;cursor:pointer;border-radius:10px}" +
       "#kz-winter-pack .kz-wp-x:hover{background:rgba(15,92,92,.08)}" +
       "@media print{#kz-winter-pack,#kz-winter-pack-css{display:none !important}}";
     document.head.appendChild(css);
   }
 
-  function liftForNewsletter() {
-    var box = document.querySelector("form.kz-nl--print:not([hidden])");
-    if (box) document.body.classList.add("has-kz-nl-print");
-    else document.body.classList.remove("has-kz-nl-print");
+  function visibleBox(el) {
+    if (!el || el.hidden || el.getAttribute("hidden") !== null) return null;
+    if (el.offsetParent === null && el !== document.body) {
+      var cs = window.getComputedStyle(el);
+      if (cs.display === "none" || cs.visibility === "hidden") return null;
+    }
+    if (!el.offsetHeight) return null;
+    return el;
+  }
+
+  /* Sit above the weekly-email print box (and the sticky print bar) so they don't overlap on a 390-wide screen. */
+  function placeCard() {
+    var card = document.getElementById("kz-winter-pack");
+    if (!card) return;
+    var bottom = 10;
+    var gap = 8;
+    var sticky = visibleBox(document.getElementById("seo-hunt-sticky")) ||
+      visibleBox(document.querySelector(".seo-hunt-sticky"));
+    if (sticky) bottom += sticky.offsetHeight + gap;
+    var nl = visibleBox(document.querySelector("form.kz-nl--print"));
+    if (nl) bottom += nl.offsetHeight + gap;
+    card.style.bottom = "calc(" + bottom + "px + env(safe-area-inset-bottom, 0px))";
+  }
+
+  function watchStack() {
+    placeCard();
+    if (watchStack.mo) return;
+    var mo = new MutationObserver(placeCard);
+    mo.observe(document.body, {
+      attributes: true,
+      childList: true,
+      subtree: true,
+      attributeFilter: ["hidden", "class", "style"]
+    });
+    window.addEventListener("resize", placeCard);
+    watchStack.mo = mo;
   }
 
   function removeCard() {
+    if (hideTimer) {
+      clearTimeout(hideTimer);
+      hideTimer = 0;
+    }
     var el = document.getElementById("kz-winter-pack");
     if (el && el.parentNode) el.parentNode.removeChild(el);
+  }
+
+  function bindDismiss(x) {
+    x.addEventListener("click", function () {
+      markDone();
+      removeCard();
+    });
+  }
+
+  function makeDismiss() {
+    var x = document.createElement("button");
+    x.type = "button";
+    x.className = "kz-wp-x";
+    x.setAttribute("aria-label", "Dismiss");
+    x.textContent = "\u00d7";
+    bindDismiss(x);
+    return x;
+  }
+
+  function showThanks(card) {
+    while (card.firstChild) card.removeChild(card.firstChild);
+    var p = document.createElement("p");
+    p.textContent = "Thanks! Look for it here on KidZooKit by Dec 15. No payment now.";
+    card.appendChild(p);
+    card.appendChild(makeDismiss());
+    placeCard();
+    if (hideTimer) clearTimeout(hideTimer);
+    hideTimer = setTimeout(removeCard, THANKS_MS);
   }
 
   function showCard() {
@@ -136,39 +200,30 @@
     shown = true;
     markSeen();
     injectStyle();
-    liftForNewsletter();
     var card = document.createElement("aside");
     card.id = "kz-winter-pack";
     card.className = "no-print";
     card.setAttribute("role", "region");
     card.setAttribute("aria-label", "Winter Break Pack");
     var p = document.createElement("p");
-    p.textContent = "Winter Break Pack, $5, coming Dec 15: notify me.";
+    p.textContent = "Winter Break Pack, $5, coming Dec 15. Want it?";
     var go = document.createElement("button");
     go.type = "button";
-    go.className = "kz-wp-notify";
-    go.textContent = "Notify me";
+    go.className = "kz-wp-yes";
+    go.textContent = "Yes, I'd use this";
     go.addEventListener("click", function () {
       var params = { source_page: pathOnly() };
       var venue = venueSlug();
       if (venue) params.venue = venue;
       track("winter_pack_notify", params);
       markDone();
-      removeCard();
-    });
-    var x = document.createElement("button");
-    x.type = "button";
-    x.className = "kz-wp-x";
-    x.setAttribute("aria-label", "Dismiss");
-    x.textContent = "\u00d7";
-    x.addEventListener("click", function () {
-      markDone();
-      removeCard();
+      showThanks(card);
     });
     card.appendChild(p);
     card.appendChild(go);
-    card.appendChild(x);
+    card.appendChild(makeDismiss());
     document.body.appendChild(card);
+    watchStack();
   }
 
   function requestShowAfterPrint() {
