@@ -129,18 +129,23 @@
     return el;
   }
 
-  /* Sit above the weekly-email print box (and the sticky print bar) so they don't overlap on a 390-wide screen. */
+  /* Sit above whatever is already docked at the bottom (newsletter and/or sticky print bar).
+     Measure on-screen tops so a CSS offset like the newsletter's 84px sticky gap is not double-counted. */
   function placeCard() {
     var card = document.getElementById("kz-winter-pack");
     if (!card) return;
-    var bottom = 10;
     var gap = 8;
+    var needed = 10;
     var sticky = visibleBox(document.getElementById("seo-hunt-sticky")) ||
       visibleBox(document.querySelector(".seo-hunt-sticky"));
-    if (sticky) bottom += sticky.offsetHeight + gap;
     var nl = visibleBox(document.querySelector("form.kz-nl--print"));
-    if (nl) bottom += nl.offsetHeight + gap;
-    card.style.bottom = "calc(" + bottom + "px + env(safe-area-inset-bottom, 0px))";
+    var vh = window.innerHeight;
+    [sticky, nl].forEach(function (el) {
+      if (!el) return;
+      var fromBottom = vh - el.getBoundingClientRect().top;
+      if (fromBottom + gap > needed) needed = fromBottom + gap;
+    });
+    card.style.bottom = needed + "px";
   }
 
   function watchStack() {
