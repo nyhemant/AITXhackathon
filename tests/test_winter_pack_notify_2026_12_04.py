@@ -23,7 +23,7 @@ FROZEN_24 = (
 )
 PAY = re.compile(r"checkout|pre-?order|stripe|payment|paypal|buy now|price-collection", re.I)
 WE = re.compile(r"\b(we|our|us)\b", re.I)
-SCRIPT = 'src="/field-pack/js/winter-pack-notify-v2.js?v=2"'
+SCRIPT = 'src="/field-pack/js/winter-pack-notify-v2.js?v=3"'
 
 
 class WinterPackNotify(unittest.TestCase):
@@ -37,12 +37,12 @@ class WinterPackNotify(unittest.TestCase):
         self.assertIn("kz_wp_done", text)
         self.assertIn("sessionStorage", text)
         self.assertIn("afterprint", text)
-        self.assertIn("Winter Break Pack, $5, coming Dec 15. Want it?", text)
+        self.assertIn("Winter Break Pack, $5, coming soon. Want it?", text)
         self.assertIn("Yes, I'd use this", text)
-        self.assertIn("Thanks! Look for it here on KidZooKit by Dec 15. No payment now.", text)
+        self.assertIn("Thanks! Look for it here on KidZooKit soon. No payment now.", text)
         self.assertIn("6000", text)
         self.assertNotIn("Notify me", text)
-        copy = "Winter Break Pack, $5, coming Dec 15. Want it? Yes, I'd use this Thanks! Look for it here on KidZooKit by Dec 15. No payment now."
+        copy = "Winter Break Pack, $5, coming soon. Want it? Yes, I'd use this Thanks! Look for it here on KidZooKit soon. No payment now."
         self.assertIsNone(WE.search(copy))
         self.assertIsNone(PAY.search(text.replace("No payment now.", "")))
         self.assertNotIn("winter_pack_email_submit", text)

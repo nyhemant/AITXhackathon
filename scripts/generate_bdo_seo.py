@@ -6991,7 +6991,7 @@ def patch_places_data_hrefs(venues: list[dict]) -> None:
 
 
 NEWSLETTER_JS_HREF = "/field-pack/js/newsletter-v1.js?v=8"
-WINTER_PACK_JS_HREF = "/field-pack/js/winter-pack-notify-v2.js?v=2"
+WINTER_PACK_JS_HREF = "/field-pack/js/winter-pack-notify-v2.js?v=3"
 # 24 scav pages stay byte-identical for live_check; this set includes the Nov 23 batch.
 WINTER_PACK_SKIP_SLUGS = TEST_SLUGS | COMPARISON_SLUGS
 

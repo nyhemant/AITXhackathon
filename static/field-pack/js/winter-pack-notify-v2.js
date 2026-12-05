@@ -191,7 +191,7 @@
   function showThanks(card) {
     while (card.firstChild) card.removeChild(card.firstChild);
     var p = document.createElement("p");
-    p.textContent = "Thanks! Look for it here on KidZooKit by Dec 15. No payment now.";
+    p.textContent = "Thanks! Look for it here on KidZooKit soon. No payment now.";
     card.appendChild(p);
     card.appendChild(makeDismiss());
     placeCard();
@@ -211,7 +211,7 @@
     card.setAttribute("role", "region");
     card.setAttribute("aria-label", "Winter Break Pack");
     var p = document.createElement("p");
-    p.textContent = "Winter Break Pack, $5, coming Dec 15. Want it?";
+    p.textContent = "Winter Break Pack, $5, coming soon. Want it?";
     var go = document.createElement("button");
     go.type = "button";
     go.className = "kz-wp-yes";
