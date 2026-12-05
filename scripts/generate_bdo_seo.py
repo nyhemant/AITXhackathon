@@ -3948,6 +3948,7 @@ def render_mission_venue_page(v: dict, mission_venue: dict) -> str:
   <script src="/field-pack/js/mission/mission-engine.js?v=14"></script>
   {print_guard}<script src="/field-pack/js/mission/mission-ui.js?v={MISSION_UI_TEST_VER if vid in BLOCK_SLUGS else MISSION_UI_JS_VER}"></script>
   {scav_js}
+{winter_pack_script_tag(vid)}
 </body>
 </html>
 """
@@ -4116,6 +4117,7 @@ def render_venue_page(v: dict) -> str:
     }})();
   </script>
   {scav_js}
+{winter_pack_script_tag(vid)}
 </body>
 </html>
 """
@@ -6989,6 +6991,32 @@ def patch_places_data_hrefs(venues: list[dict]) -> None:
 
 
 NEWSLETTER_JS_HREF = "/field-pack/js/newsletter-v1.js?v=8"
+WINTER_PACK_JS_HREF = "/field-pack/js/winter-pack-notify-v1.js?v=1"
+# 24 scav pages stay byte-identical for live_check; this set includes the Nov 23 batch.
+WINTER_PACK_SKIP_SLUGS = TEST_SLUGS | COMPARISON_SLUGS
+
+
+def winter_pack_script_tag(slug: str = "") -> str:
+    """Demand-signal script. Omitted on the 24 scav pages (and so the Nov 23 batch)."""
+    if slug in WINTER_PACK_SKIP_SLUGS:
+        return ""
+    return f'  <script src="{WINTER_PACK_JS_HREF}"></script>\n'
+
+
+def add_winter_pack_script(html: str, slug: str = "") -> str:
+    """Idempotent: add the script before </body> when this page may show the card."""
+    if slug in WINTER_PACK_SKIP_SLUGS:
+        return html
+    if "winter-pack-notify-v1.js" in html:
+        return html
+    tag = winter_pack_script_tag(slug)
+    if not tag:
+        return html
+    if "</body>" in html:
+        return html.replace("</body>", tag + "</body>", 1)
+    return html
+
+
 NEWSLETTER_CSS_HREF = "/field-pack/css/newsletter-v1.css?v=6"
 NEWSLETTER_NOTICE = (
     "Your email is used only to send this weekly email. "
