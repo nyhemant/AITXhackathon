@@ -7022,7 +7022,7 @@ NEWSLETTER_NOTICE = (
     "Your email is used only to send this weekly email. "
     "Unsubscribe any time."
 )
-PRINTABLE_NEWSLETTER_SLUGS = ("scavenger-hunt", "animal-bingo", "zoo-day-journal")
+PRINTABLE_NEWSLETTER_SLUGS = ("scavenger-hunt", "animal-bingo", "zoo-day-journal", "teacher-handout")
 # Round 2 (2026-11-20): the weekly email on the print path of every place page.
 PLACE_PRINT_HEADING = "Printing your hunt? Get a new animal each week."
 
