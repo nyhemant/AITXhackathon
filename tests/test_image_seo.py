@@ -24,7 +24,7 @@ class ImageSeoTest(unittest.TestCase):
         # 295 since 2026-11-25: + /games/ and /games/memory/.
         # 296 since 2026-11-25: + /games/word-search/.
         # 297 since 2026-11-25: + /games/who-am-i/.
-        self.assertEqual(len(urls), 297)
+        self.assertEqual(len(urls), 298)  # +1 /printables/teacher-handout/ (2026-12-10)
         imgs = {u.find("s:loc", NS).text: [i.find("i:loc", NS).text for i in u.findall("i:image", NS)] for u in urls}
         cards = [k for k in imgs if re.search(r"/field-pack/cards/[^/]+/$", k)]
         self.assertGreaterEqual(len(cards), 58)

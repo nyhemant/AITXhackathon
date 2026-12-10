@@ -33,7 +33,8 @@ class NoindexThin(unittest.TestCase):
             # 295 since 2026-11-25 (+ /games/ and /games/memory/).
             # 296 since 2026-11-25 (+ /games/word-search/).
             # 297 since 2026-11-25 (+ /games/who-am-i/).
-            self.assertEqual(xml.count("<url>"), 297, sm)
+            # 298 since 2026-12-10 (+ /printables/teacher-handout/).
+            self.assertEqual(xml.count("<url>"), 298, sm)
             for slug in NOINDEX:
                 self.assertNotIn(f"/field-pack/{slug}/</loc>", xml)
             for slug in STAY_INDEXED:
