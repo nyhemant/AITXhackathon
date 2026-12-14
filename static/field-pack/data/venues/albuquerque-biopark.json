@@ -12,7 +12,7 @@
   "last_verified": "2026-08-23",
   "verified_by": "research",
   "status": "verified",
-  "tagline": "Gorillas and chimps first, then a reticulated giraffe — Asian elephants, not African.",
+  "tagline": "Starter list: gorillas and chimps first, then a reticulated giraffe — Asian elephants, not African.",
   "practical": {
     "typical_duration": "half day (zoo only)",
     "ticket_note": "BioPark tickets may bundle — confirm on cabq.gov BioPark pages.",
@@ -43,16 +43,17 @@
       },
       "catalog_id": "western-lowland-gorilla",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Western lowland gorilla",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     },
     {
       "id": "chimpanzee",
       "label": "Chimpanzee",
       "emoji": "🐵",
-      "one_liner": "Chimp play and chatter on the primate side.",
+      "one_liner": "Watch what the hands and faces are doing.",
       "tags": [
         "primates",
         "play"
@@ -70,16 +71,17 @@
       },
       "catalog_id": "chimpanzee",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Chimpanzee",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     },
     {
       "id": "reticulated_giraffe",
       "label": "Reticulated giraffe",
       "emoji": "🦒",
-      "one_liner": "Official reticulated giraffe — look up from the path.",
+      "one_liner": "Look way up.",
       "tags": [
         "tall",
         "outdoor",
@@ -98,10 +100,11 @@
       },
       "catalog_id": "reticulated-giraffe",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Reticulated giraffe",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     },
     {
       "id": "cheetah",
@@ -125,10 +128,11 @@
       },
       "catalog_id": "cheetah",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Cheetah",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     },
     {
       "id": "orangutan",
@@ -153,16 +157,17 @@
       },
       "catalog_id": "orangutan",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Orangutan",
-      "core": true
+      "core": true,
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     },
     {
       "id": "nile_hippo",
       "label": "Hippo",
       "emoji": "🦛",
-      "one_liner": "Official Hippo — watch the water window.",
+      "one_liner": "Can you spot the hippo, in the water or out of it?",
       "tags": [
         "big",
         "water",
@@ -181,11 +186,12 @@
       },
       "catalog_id": "nile-hippo",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Hippo",
       "core": true,
-      "presence_note": "Official city animals page: Hippo. Soft Hippo."
+      "presence_note": "Official city animals page: Hippo. Soft Hippo.",
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     },
     {
       "id": "zebra",
@@ -210,11 +216,12 @@
       },
       "catalog_id": "zebra",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Zebra",
       "core": false,
-      "presence_note": "Official: Hartmann's Mountain Zebra."
+      "presence_note": "Official: Hartmann's Mountain Zebra.",
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     },
     {
       "id": "warthog",
@@ -238,16 +245,17 @@
       },
       "catalog_id": "warthog",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Warthog",
-      "core": false
+      "core": false,
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     },
     {
       "id": "caribbean_flamingo",
       "label": "Flamingo",
       "emoji": "🦩",
-      "one_liner": "American flamingo flock — long legs in the shallows.",
+      "one_liner": "American flamingo — look at those long legs.",
       "tags": [
         "birds",
         "color",
@@ -266,11 +274,12 @@
       },
       "catalog_id": "caribbean-flamingo",
       "presence": "verified",
-      "presence_checked": "2026-08-23",
-      "presence_source": "official_animals_page",
+      "presence_checked": "2026-12-14",
+      "presence_source": "official_site_page",
       "display_label": "Flamingo",
       "core": false,
-      "presence_note": "Official: American Flamingo (Caribbean form). Soft Flamingo."
+      "presence_note": "Official: American Flamingo (Caribbean form). Soft Flamingo.",
+      "presence_url": "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals"
     }
   ],
   "content_mode": "curated",
@@ -292,7 +301,7 @@
     "chimpanzee",
     "reticulated_giraffe"
   ],
-  "research_notes": "[2026-08-23] Official-source Wave 2b public list pass (cabq.gov zoo-animals). Lion omitted — not on the current city animals page.",
+  "research_notes": "[2026-08-23] Official-source Wave 2b public list pass (cabq.gov zoo-animals). Lion omitted — not on the current city animals page. [2026-12-14] Honolulu pattern (ChiefGrok): Starter-list tagline; every find sourced to the official ABQ BioPark Zoo animals page (all nine names listed there, checked 2026-12-14); flavor lines that implied unlisted features (hippo water window, flamingo flock, giraffe path view) are now plain prompts.",
   "list_confidence": "audited",
   "do_not_list": [
     {
@@ -326,7 +335,7 @@
       "as_of": "2026-08-23"
     }
   ],
-  "last_presence_audit": "2026-08-23",
+  "last_presence_audit": "2026-12-14",
   "presence_sources": [
     "https://www.cabq.gov/artsculture/biopark/zoo/zoo-animals",
     "https://www.cabq.gov/artsculture/biopark/zoo"
