@@ -2105,6 +2105,8 @@ SEO_TITLE_LABELS = {
     "lincoln-park-zoo": "Lincoln Park Zoo Scavenger Hunt",
     # 2026-11-30 top-10 pass: "<place> scavenger hunt" with Phoenix; full name in the H1.
     "arizona-science-center": "Phoenix Science Museum Scavenger Hunt: AZ Science Center",
+    # 2026-12-14: Boston query page; full venue name stays in the title.
+    "museum-of-science-boston": "Boston Science Museum Scavenger Hunt: Museum of Science",
 }
 
 SEO_META_DESCRIPTIONS = {
