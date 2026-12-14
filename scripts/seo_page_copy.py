@@ -262,3 +262,6 @@ PAGE_COPY["/field-pack/arizona-science-center/"] = {
         "SkyCycle and CaveScape as kids find them."
     ),
 }
+PAGE_COPY["/field-pack/museum-of-science-boston/"] = {
+    "h1": "Boston Science Museum Scavenger Hunt: Museum of Science",
+}
