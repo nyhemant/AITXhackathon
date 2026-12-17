@@ -57,6 +57,7 @@ PRINTABLE = {
     "museum": ("/printables/zoo-day-journal/", "Draw-and-wonder trip journal printable"),
     "park": ("/printables/", "Park scavenger hunt printable"),
 }
+TEACHER_HREF, TEACHER_TEXT = "/printables/teacher-handout/", "Field trip teacher handout printable"
 PROPER = {"African", "American", "Asian", "Caribbean", "Galápagos", "Nile", "Sumatran", "Western", "Woven"}
 WORLD_SLOTS = 2
 MIN_PLACE_INBOUND = 3
@@ -188,6 +189,8 @@ def place_block(v, places, cards, picked=None):
     out.append("</ul></div>")
     out.append('\n        <div class="kz-explore-col"><h3>Print for the trip</h3><ul>')
     out.append(f'<li><a href="{pr_href}" data-related-link="printable">{E(pr_text)}</a></li>')
+    if grp != "park":  # 2026-12-17: every zoo/aquarium/museum page also links the Teacher Handout page (#525)
+        out.append(f'<li><a href="{TEACHER_HREF}" data-related-link="teacher-handout">{E(TEACHER_TEXT)}</a></li>')
     hub, hub_label, plural = HUB[v["type"]]
     out.append(f'<li><a href="{hub}" data-related-link="hub">All {E(plural)} with kid hunts</a></li>')
     out.append("</ul></div>\n      </div>\n    </section>\n")
