@@ -2,7 +2,7 @@
 
 KidZooKit is a free Field Trip Kit for families: an at-home virtual zoo (plus aquariums, museums, and parks). Pick a place or an animal. Get a short activity with real photos, questions to ask, and an optional printable mission.
 
-Live site: [kidzookit.com](https://kidzookit.com). Legacy `1less.app` / `www.1less.app` 301 here.
+Live site: [kidzookit.com](https://kidzookit.com). [1less.app](https://1less.app) is now its own live app with Dinner, Bedtime book, and Study tabs.
 
 No account, no email, no ads. Kid-facing printables use **mission** language (for example, “Your mission at the Dallas Zoo”).
 
